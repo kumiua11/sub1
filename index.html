@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sub1.vn - Hệ Thống Dịch Vụ Mạng Xã Hội</title>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;700&display=swap" rel="stylesheet">
+    <style>
+        /* CSS - PHẦN TRANG TRÍ */
+        body { font-family: 'Roboto', sans-serif; background-color: #f0f2f5; margin: 0; padding: 0; }
+        
+        /* Thanh Menu */
+        nav { background: #1a73e8; color: white; padding: 15px 50px; display: flex; justify-content: space-between; align-items: center; box-shadow: 0 2px 5px rgba(0,0,0,0.1); }
+        nav .logo { font-size: 24px; font-weight: bold; cursor: pointer; }
+        nav ul { list-style: none; display: flex; margin: 0; }
+        nav ul li { margin-left: 20px; cursor: pointer; font-weight: 500; }
+        nav ul li:hover { color: #ffeb3b; }
+
+        /* Phần Tiêu đề chính */
+        .hero { background: linear-gradient(135deg, #1a73e8, #0d47a1); color: white; text-align: center; padding: 60px 20px; }
+        .hero h1 { margin: 0; font-size: 36px; }
+        .hero p { opacity: 0.9; margin-top: 10px; }
+
+        /* Nội dung chính */
+        .container { max-width: 1000px; margin: -40px auto 40px; padding: 20px; }
+        
+        /* Form Đăng nhập */
+        .login-box { background: white; padding: 30px; border-radius: 12px; box-shadow: 0 4px 20px rgba(0,0,0,0.08); text-align: center; margin-bottom: 30px; }
+        input { width: 90%; padding: 12px; margin: 10px 0; border: 1px solid #ddd; border-radius: 6px; outline: none; }
+        input:focus { border-color: #1a73e8; }
+        
+        .btn { display: inline-block; width: 95%; padding: 12px; background: #1a73e8; color: white; border: none; border-radius: 6px; cursor: pointer; font-weight: bold; font-size: 16px; transition: 0.3s; text-decoration: none; }
+        .btn:hover { background: #1557b0; transform: translateY(-2px); box-shadow: 0 5px 15px rgba(26,115,232,0.3); }
+
+        /* Danh sách Dịch vụ */
+        .services { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 20px; margin-top: 20px; }
+        .service-card { background: white; padding: 20px; border-radius: 10px; text-align: center; border-bottom: 4px solid #1a73e8; transition: 0.3s; }
+        .service-card:hover { transform: scale(1.03); }
+        .service-card h4 { color: #333; margin-bottom: 10px; }
+        .service-card .price { color: #e91e63; font-weight: bold; font-size: 20px; }
+
+        footer { text-align: center; padding: 20px; color: #777; font-size: 14px; }
+    </style>
+</head>
+<body>
+
+    <nav>
+        <div class="logo">SUB1.VN</div>
+        <ul>
+            <li>Trang chủ</li>
+            <li>Bảng giá</li>
+            <li>Liên hệ</li>
+        </ul>
+    </nav>
+
+    <div class="hero">
+        <h1>Hệ Thống Dịch Vụ Mạng Xã Hội</h1>
+        <p>Uy tín - Tự động - Bảo mật 100%</p>
+    </div>
+
+    <div class="container">
+        <div class="login-box">
+            <h3>Đăng nhập vào hệ thống</h3>
+            <input type="text" id="user" placeholder="Tên đăng nhập hoặc Email">
+            <input type="password" id="pass" placeholder="Mật khẩu">
+            <button class="btn" onclick="checkLogin()">ĐĂNG NHẬP NGAY</button>
+            <p style="font-size: 14px; color: #666;">Chưa có tài khoản? <a href="#" style="color: #1a73e8;">Đăng ký tại đây</a></p>
+        </div>
+
+        <h2 style="text-align: center; color: #333;">Dịch Vụ Nổi Bật</h2>
+        <div class="services">
+            <div class="service-card">
+                <h4>Tăng Like Facebook</h4>
+                <p>Giá từ</p>
+                <div class="price">10đ / like</div>
+                <p style="font-size: 12px; color: #888;">Tốc độ cực nhanh</p>
+            </div>
+            <div class="service-card">
+                <h4>Tăng Follow TikTok</h4>
+                <p>Giá từ</p>
+                <div class="price">50đ / sub</div>
+                <p style="font-size: 12px; color: #888;">Bảo hành 30 ngày</p>
+            </div>
+            <div class="service-card">
+                <h4>Tăng View YouTube</h4>
+                <p>Giá từ</p>
+                <div class="price">35đ / view</div>
+                <p style="font-size: 12px; color: #888;">Người dùng thật</p>
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        &copy; 2026 Bản quyền thuộc về Sub1.vn Team
+    </footer>
+
+    <script>
+        function checkLogin() {
+            var u = document.getElementById('user').value;
+            var p = document.getElementById('pass').value;
+
+            if(u == "" || p == "") {
+                alert("Vui lòng điền đầy đủ tài khoản và mật khẩu!");
+            } else {
+                alert("Chào mừng " + u + "! Bạn đã đăng nhập thành công vào hệ thống.");
+                // Sau này bạn sẽ code để chuyển trang ở đây
+            }
+        }
+    </script>
+</body>
+</html><!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sub1.vn - Hệ Thống Dịch Vụ Mạng Xã Hội</title>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;700&display=swap" rel="stylesheet">
+    <style>
+        /* CSS - PHẦN TRANG TRÍ */
+        body { font-family: 'Roboto', sans-serif; background-color: #f0f2f5; margin: 0; padding: 0; }
+        
+        /* Thanh Menu */
+        nav { background: #1a73e8; color: white; padding: 15px 50px; display: flex; justify-content: space-between; align-items: center; box-shadow: 0 2px 5px rgba(0,0,0,0.1); }
+        nav .logo { font-size: 24px; font-weight: bold; cursor: pointer; }
+        nav ul { list-style: none; display: flex; margin: 0; }
+        nav ul li { margin-left: 20px; cursor: pointer; font-weight: 500; }
+        nav ul li:hover { color: #ffeb3b; }
+
+        /* Phần Tiêu đề chính */
+        .hero { background: linear-gradient(135deg, #1a73e8, #0d47a1); color: white; text-align: center; padding: 60px 20px; }
+        .hero h1 { margin: 0; font-size: 36px; }
+        .hero p { opacity: 0.9; margin-top: 10px; }
+
+        /* Nội dung chính */
+        .container { max-width: 1000px; margin: -40px auto 40px; padding: 20px; }
+        
+        /* Form Đăng nhập */
+        .login-box { background: white; padding: 30px; border-radius: 12px; box-shadow: 0 4px 20px rgba(0,0,0,0.08); text-align: center; margin-bottom: 30px; }
+        input { width: 90%; padding: 12px; margin: 10px 0; border: 1px solid #ddd; border-radius: 6px; outline: none; }
+        input:focus { border-color: #1a73e8; }
+        
+        .btn { display: inline-block; width: 95%; padding: 12px; background: #1a73e8; color: white; border: none; border-radius: 6px; cursor: pointer; font-weight: bold; font-size: 16px; transition: 0.3s; text-decoration: none; }
+        .btn:hover { background: #1557b0; transform: translateY(-2px); box-shadow: 0 5px 15px rgba(26,115,232,0.3); }
+
+        /* Danh sách Dịch vụ */
+        .services { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 20px; margin-top: 20px; }
+        .service-card { background: white; padding: 20px; border-radius: 10px; text-align: center; border-bottom: 4px solid #1a73e8; transition: 0.3s; }
+        .service-card:hover { transform: scale(1.03); }
+        .service-card h4 { color: #333; margin-bottom: 10px; }
+        .service-card .price { color: #e91e63; font-weight: bold; font-size: 20px; }
+
+        footer { text-align: center; padding: 20px; color: #777; font-size: 14px; }
+    </style>
+</head>
+<body>
+
+    <nav>
+        <div class="logo">SUB1.VN</div>
+        <ul>
+            <li>Trang chủ</li>
+            <li>Bảng giá</li>
+            <li>Liên hệ</li>
+        </ul>
+    </nav>
+
+    <div class="hero">
+        <h1>Hệ Thống Dịch Vụ Mạng Xã Hội</h1>
+        <p>Uy tín - Tự động - Bảo mật 100%</p>
+    </div>
+
+    <div class="container">
+        <div class="login-box">
+            <h3>Đăng nhập vào hệ thống</h3>
+            <input type="text" id="user" placeholder="Tên đăng nhập hoặc Email">
+            <input type="password" id="pass" placeholder="Mật khẩu">
+            <button class="btn" onclick="checkLogin()">ĐĂNG NHẬP NGAY</button>
+            <p style="font-size: 14px; color: #666;">Chưa có tài khoản? <a href="#" style="color: #1a73e8;">Đăng ký tại đây</a></p>
+        </div>
+
+        <h2 style="text-align: center; color: #333;">Dịch Vụ Nổi Bật</h2>
+        <div class="services">
+            <div class="service-card">
+                <h4>Tăng Like Facebook</h4>
+                <p>Giá từ</p>
+                <div class="price">10đ / like</div>
+                <p style="font-size: 12px; color: #888;">Tốc độ cực nhanh</p>
+            </div>
+            <div class="service-card">
+                <h4>Tăng Follow TikTok</h4>
+                <p>Giá từ</p>
+                <div class="price">50đ / sub</div>
+                <p style="font-size: 12px; color: #888;">Bảo hành 30 ngày</p>
+            </div>
+            <div class="service-card">
+                <h4>Tăng View YouTube</h4>
+                <p>Giá từ</p>
+                <div class="price">35đ / view</div>
+                <p style="font-size: 12px; color: #888;">Người dùng thật</p>
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        &copy; 2026 Bản quyền thuộc về Sub1.vn Team
+    </footer>
+
+    <script>
+        function checkLogin() {
+            var u = document.getElementById('user').value;
+            var p = document.getElementById('pass').value;
+
+            if(u == "" || p == "") {
+                alert("Vui lòng điền đầy đủ tài khoản và mật khẩu!");
+            } else {
+                alert("Chào mừng " + u + "! Bạn đã đăng nhập thành công vào hệ thống.");
+                // Sau này bạn sẽ code để chuyển trang ở đây
+            }
+        }
+    </script>
+</body>
+</html>

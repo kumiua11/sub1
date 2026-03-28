@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <title>Trang Quản Trị - Admin Sub1.vn</title>
+    <style>
+        body { font-family: sans-serif; display: flex; margin: 0; background: #f4f7f6; }
+        /* Thanh bên trái (Sidebar) */
+        .sidebar { width: 250px; height: 100vh; background: #2c3e50; color: white; padding: 20px; }
+        .sidebar h2 { border-bottom: 1px solid #555; padding-bottom: 10px; }
+        .sidebar ul { list-style: none; padding: 0; }
+        .sidebar li { padding: 15px; border-bottom: 1px solid #34495e; cursor: pointer; }
+        .sidebar li:hover { background: #34495e; }
+        /* Nội dung chính */
+        .main { flex: 1; padding: 30px; }
+        .card-group { display: flex; gap: 20px; }
+        .card { background: white; padding: 20px; flex: 1; border-radius: 8px; box-shadow: 0 2px 5px rgba(0,0,0,0.1); }
+        .card h3 { margin: 0; color: #7f8c8d; }
+        .card p { font-size: 24px; font-weight: bold; color: #2c3e50; }
+        table { width: 100%; background: white; margin-top: 20px; border-collapse: collapse; }
+        th, td { padding: 12px; border: 1px solid #ddd; text-align: left; }
+        th { background: #f8f9fa; }
+    </style>
+</head>
+<body>
+
+    <div class="sidebar">
+        <h2>ADMIN PANEL</h2>
+        <ul>
+            <li>Bảng điều khiển</li>
+            <li>Quản lý thành viên</li>
+            <li>Đơn hàng mới</li>
+            <li>Cài đặt hệ thống</li>
+            <li style="color: #e74c3c;">Đăng xuất</li>
+        </ul>
+    </div>
+
+    <div class="main">
+        <h1>Thống kê hệ thống</h1>
+        <div class="card-group">
+            <div class="card">
+                <h3>Tổng thành viên</h3>
+                <p>1,250</p>
+            </div>
+            <div class="card">
+                <h3>Số dư hệ thống</h3>
+                <p>15,000,000đ</p>
+            </div>
+            <div class="card">
+                <h3>Đơn hàng hôm nay</h3>
+                <p>85</p>
+            </div>
+        </div>
+
+        <h2>Danh sách đơn hàng gần đây</h2>
+        <table>
+            <tr>
+                <th>ID</th>
+                <th>Khách hàng</th>
+                <th>Dịch vụ</th>
+                <th>Giá</th>
+                <th>Trạng thái</th>
+            </tr>
+            <tr>
+                <td>#101</td>
+                <td>NguyenVanA</td>
+                <td>Tăng 1000 Like FB</td>
+                <td>10,000đ</td>
+                <td style="color: green;">Thành công</td>
+            </tr>
+            <tr>
+                <td>#102</td>
+                <td>HoangAnh</td>
+                <td>Tăng 500 Follow TikTik</td>
+                <td>25,000đ</td>
+                <td style="color: orange;">Đang chạy...</td>
+            </tr>
+        </table>
+    </div>
+
+</body>
+</html>
